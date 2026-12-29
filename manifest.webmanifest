@@ -1,0 +1,17 @@
+{
+  "name": "NEXUS — Votre mémoire",
+  "short_name": "NEXUS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080a14",
+  "theme_color": "#080a14",
+  "description": "Votre mémoire. Votre assistant. Toujours avec vous.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
